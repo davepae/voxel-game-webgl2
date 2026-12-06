@@ -1,5 +1,7 @@
 # Voxel Sandbox (WebGL2)
 
+**▶ Play in your browser: https://davepae.github.io/voxel-game-webgl2/**
+
 A small Minecraft-inspired voxel game in a single self-contained `index.html`. It uses vanilla HTML, CSS, JavaScript and raw WebGL2. There are no libraries, CDNs, images or network requests. Shaders, matrix math, noise, the PRNG and the texture atlas are all written from scratch.
 
 - 128×128×64 world (8×8 chunks of 16×16 columns) with seeded terrain: plains, desert, beaches, lakes and trees
