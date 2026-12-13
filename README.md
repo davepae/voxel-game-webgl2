@@ -1,6 +1,9 @@
 # Voxel Sandbox (WebGL2)
 
-**▶ Play in your browser: https://davepae.github.io/voxel-game-webgl2/**
+**▶ Play in your browser:**
+
+1. **Built by Claude Opus 5.5:** https://davepae.github.io/voxel-game-webgl2/
+2. **Built by Qwen4-35B-A3B:** https://davepae.github.io/voxel-game-webgl2/models/qwen4-35b-a3b-balanced/ ([source](https://github.com/davepae/voxel-game-webgl2/blob/main/models/qwen4-35b-a3b-balanced/index.html))
 
 A small Minecraft-inspired voxel game in a single self-contained `index.html`. It uses vanilla HTML, CSS, JavaScript and raw WebGL2. There are no libraries, CDNs, images or network requests. Shaders, matrix math, noise, the PRNG and the texture atlas are all written from scratch.
 
